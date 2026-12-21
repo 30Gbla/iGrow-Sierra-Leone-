@@ -8,7 +8,7 @@ A web programming coursework prototype for an agricultural marketplace in Sierra
 
 - A responsive landing page and marketplace with sample listings for rice, cocoa, cassava, vegetables, coffee, and farm equipment.
 - Product search and category controls, an agricultural resource section, and a sample enquiry form.
-- A standalone implementation using HTML, CSS, and JavaScript. No build step or server is required.
+- A standalone implementation using HTML, CSS, JavaScript, and jQuery. No build step or server is required; internet access loads jQuery, fonts, and images.
 
 ## Run locally
 
@@ -16,4 +16,4 @@ Download `iGrowSierraLeone_Standalone.html` from this repository and open it in 
 
 ## Scope
 
-This is a front-end demonstration, not a live marketplace. The listings and use cases are illustrative. There are no real seller accounts, payments, or transactions; do not enter personal information in the demo.
+This is a front-end demonstration, not a live marketplace. The listings and use cases are illustrative. The enquiry form validates sample input in the browser and does not send messages. There are no real seller accounts, payments, or transactions.
