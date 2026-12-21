@@ -34,7 +34,8 @@ html{scroll-behavior:smooth}body{background:#f6f8f5}section[id]{scroll-margin-to
 
 </style>
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-  <script defer>
+  <script>
+document.addEventListener('DOMContentLoaded', function () {
 /* iGrow Sierra Leone | Coursework 1 | JavaScript + jQuery interactions */
 // Vanilla JavaScript: mobile menu, input keydown and live character counter.
 const menuToggle = document.getElementById('menuToggle');
@@ -113,6 +114,7 @@ $(document).ready(function () {
     });
 });
 
+});
 </script>
 </head>
 <body>
