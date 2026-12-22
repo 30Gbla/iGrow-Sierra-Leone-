@@ -1,0 +1,204 @@
+/* Basic styles for the page */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #24352a;
+    background-color: #f8faf7;
+    line-height: 1.6;
+}
+
+/* Header and menu links */
+header {
+    background-color: #22613e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #f3c64d;
+    color: #24352a;
+}
+
+/* Welcome banner */
+.welcome {
+    background-image: linear-gradient(rgba(17, 70, 39, 0.7), rgba(17, 70, 39, 0.7)), url("images/hero-farm.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.welcome h2 {
+    color: #ffce45;
+    font-size: 34px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #f3c64d;
+    color: #24352a;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Page sections */
+.content-section {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.content-section h2 {
+    color: #22613e;
+    border-bottom: 2px solid #f3c64d;
+    padding-bottom: 8px;
+}
+
+/* Product images and cards */
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #d5dfd5;
+    padding: 15px;
+    width: 200px;
+    border-radius: 6px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    color: #22613e;
+}
+
+/* Crop information table */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #aebdaf;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #dcebdc;
+}
+
+/* Contact form fields and buttons */
+fieldset {
+    border: 1px solid #9db39f;
+    padding: 20px;
+    background-color: white;
+}
+
+legend {
+    color: #22613e;
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    box-sizing: border-box;
+    padding: 9px;
+    border: 1px solid #9db39f;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #f3c64d;
+}
+
+button {
+    margin-top: 15px;
+    margin-right: 10px;
+    padding: 10px 16px;
+    background-color: #22613e;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #17462d;
+}
+
+#characterCount, #formNote {
+    font-size: 14px;
+    color: #59675c;
+}
+
+footer {
+    background-color: #22613e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Adjust the layout for tablets */
+@media screen and (max-width: 800px) {
+    .content-section {
+        margin: 15px;
+    }
+
+    .product-card {
+        width: 40%;
+    }
+}
+
+/* Make the menu and cards fit smaller screens */
+@media screen and (max-width: 500px) {
+    nav a {
+        display: block;
+        border-top: 1px solid #548365;
+    }
+
+    .welcome {
+        padding: 45px 15px;
+    }
+
+    .welcome h2 {
+        font-size: 26px;
+    }
+
+    .product-card {
+        width: 100%;
+    }
+}

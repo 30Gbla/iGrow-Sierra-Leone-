@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iGrow Sierra Leone</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="jquery.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Header with links to each part of the page -->
+    <header id="home">
+        <h1>iGrow Sierra Leone</h1>
+        <p>Growing together through agriculture</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#information">Information</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main welcome message -->
+    <section class="welcome">
+        <h2>Welcome to iGrow Sierra Leone</h2>
+        <p>Learn about farming and agricultural products in Sierra Leone.</p>
+        <a class="button" href="#products">View Our Products</a>
+    </section>
+
+    <!-- Information about the website -->
+    <section id="about" class="content-section">
+        <h2>About Our Website</h2>
+        <p>
+            Agriculture is important to many communities in Sierra Leone.
+            This website introduces some common crops and shares simple
+            information about farming and local markets.
+        </p>
+        <h3>Our aims</h3>
+        <ul>
+            <li>Share information about agricultural products.</li>
+            <li>Encourage interest in local farming.</li>
+            <li>Help visitors learn about Sierra Leonean agriculture.</li>
+        </ul>
+    </section>
+
+    <!-- Products grown in Sierra Leone -->
+    <section id="products" class="content-section">
+        <h2>Agricultural Products</h2>
+        <p>Move your mouse over a product card to highlight it.</p>
+        <div class="product-container">
+            <article class="product-card">
+                <img src="images/rice.jpg" alt="Rice grown on a farm">
+                <h3>Rice</h3>
+                <p>Rice is a common staple food in Sierra Leone.</p>
+            </article>
+            <article class="product-card">
+                <img src="images/cocoa.jpg" alt="Cocoa beans">
+                <h3>Cocoa</h3>
+                <p>Cocoa is an agricultural crop used to make chocolate.</p>
+            </article>
+            <article class="product-card">
+                <img src="images/cassava.jpg" alt="Cassava crop">
+                <h3>Cassava</h3>
+                <p>Cassava is used to prepare different local foods.</p>
+            </article>
+            <article class="product-card">
+                <img src="images/vegetables.jpg" alt="Fresh vegetables">
+                <h3>Vegetables</h3>
+                <p>Farmers grow vegetables for households and markets.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Crop information and farming tips -->
+    <section id="information" class="content-section">
+        <h2>Farming Information</h2>
+        <p>Here are examples of agricultural products and their uses.</p>
+        <table>
+            <tr>
+                <th>Product</th>
+                <th>Common Use</th>
+            </tr>
+            <tr>
+                <td>Rice</td>
+                <td>Food</td>
+            </tr>
+            <tr>
+                <td>Cocoa</td>
+                <td>Food processing</td>
+            </tr>
+            <tr>
+                <td>Cassava</td>
+                <td>Local meals</td>
+            </tr>
+            <tr>
+                <td>Vegetables</td>
+                <td>Food and markets</td>
+            </tr>
+        </table>
+
+        <h3>Three simple farming tips</h3>
+        <ol>
+            <li>Choose crops that suit the local growing conditions.</li>
+            <li>Check the soil and water needs of each crop.</li>
+            <li>Plan how to transport produce to the market.</li>
+        </ol>
+    </section>
+
+    <!-- Contact details and message form -->
+    <section id="contact" class="content-section">
+        <h2>Contact Us</h2>
+        <p>Have a question? Fill in the form below.</p>
+        <form id="contactForm">
+            <fieldset>
+                <legend>Your Details</legend>
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telephone">Telephone Number (8 digits):</label>
+                <input type="tel" id="telephone" name="telephone"
+                       pattern="[0-9]{8}" minlength="8" maxlength="8"
+                       title="Enter exactly 8 digits" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5"
+                          maxlength="200" required></textarea>
+                <p id="characterCount">Characters: 0 / 200</p>
+
+                <button type="submit">Send Message</button>
+                <button type="reset">Clear Form</button>
+            </fieldset>
+        </form>
+        <p id="formNote">This form does not send data to a server.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 iGrow Sierra Leone</p>
+    </footer>
+
+</body>
+</html>
