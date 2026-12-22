@@ -1,0 +1,222 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f1;
+    margin: 0;
+    padding: 0;
+}
+
+#header, #footer {
+    background-color: #245f40;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#header p {
+    color: #efc14d;
+}
+
+h1, h2 {
+    font-family: Georgia, serif;
+}
+
+h2 {
+    color: #245f40;
+}
+
+/* Navigation menu */
+#menu {
+    background-color: #245f40;
+    overflow: hidden;
+}
+
+#menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+#menu li {
+    float: left;
+}
+
+#menu a, #menu .disabled {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+#menu a:hover {
+    background-color: #19452e;
+}
+
+#menu .disabled {
+    background-color: #ddd;
+    color: #666;
+    cursor: not-allowed;
+}
+
+#menu input {
+    background-color: #efc14d;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+}
+
+#content {
+    padding: 20px;
+    min-height: 55vh;
+}
+
+.welcome {
+    padding: 10px 20px;
+    background-color: #e6eee2;
+}
+
+/* Forms */
+.loginBox {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.loginBox label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+.loginBox input, .loginBox select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+}
+
+.loginBox input[type=submit] {
+    background-color: #245f40;
+    color: white;
+    cursor: pointer;
+}
+
+.loginBox table {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.error {
+    color: #b00020;
+    display: block;
+}
+
+.success {
+    color: #245f40;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Marketplace and home */
+.hero {
+    background-color: #245f40;
+    background-image: linear-gradient(rgba(20, 54, 34, 0.65), rgba(20, 54, 34, 0.65)), url('../Images/hero-farm.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+    color: white;
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #efc14d;
+    color: black;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product {
+    width: 22%;
+    margin: 1%;
+    padding: 15px;
+    box-sizing: border-box;
+    background-color: white;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Farmer and stock tables */
+.dataTable {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.dataTable th {
+    background-color: #245f40;
+    color: white;
+}
+
+.dataTable th, .dataTable td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+.dataTable tr:nth-child(even) {
+    background-color: #edf2e9;
+}
+
+a:focus, input:focus, select:focus {
+    outline: 2px solid #b88a16;
+}
+
+/* Tablet layout */
+@media only screen and (max-width: 900px) {
+    .product {
+        width: 45%;
+    }
+}
+
+/* Mobile layout */
+@media only screen and (max-width: 600px) {
+    #menu li {
+        float: none;
+        width: 100%;
+    }
+    #menu input {
+        width: 100%;
+    }
+    .product {
+        width: 100%;
+    }
+    .loginBox {
+        margin: 15px;
+    }
+    #content {
+        padding: 10px;
+    }
+    .hero {
+        padding: 40px 10px;
+    }
+    .dataTable th, .dataTable td {
+        padding: 6px;
+        font-size: 13px;
+    }
+}
+
