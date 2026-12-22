@@ -1,0 +1,43 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="iGrowSierraLeone.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="en">
+    <head runat="server">
+        <title>iGrow Sierra Leone</title>
+        <link href="Styles/Site.css" rel="stylesheet" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    </head>
+    <body>
+        <form id="form1" runat="server">
+            <div id="header">
+                <h1>iGrow Sierra Leone</h1>
+                <p>Connecting farmers and buyers</p>
+            </div>
+            <div id="menu">
+                <ul>
+                    <li>
+                        <asp:HyperLink ID="lnkHome" runat="server" NavigateUrl="~/Default.aspx" Text="Home" />
+                    </li>
+                    <li>
+                        <asp:HyperLink ID="lnkMarketplace" runat="server" NavigateUrl="~/Marketplace.aspx" Text="Marketplace" />
+                    </li>
+                    <li>
+                        <asp:HyperLink ID="lnkFarmers" runat="server" NavigateUrl="~/Farmers.aspx" Text="Farmers" />
+                    </li>
+                    <li>
+                        <asp:HyperLink ID="lnkManagement" runat="server" NavigateUrl="~/Management.aspx" Text="Management" />
+                    </li>
+                    <li>
+                        <asp:Button ID="btnLogout" runat="server" Text="Logout" CausesValidation="false" OnClick="btnLogout_Click" />
+                    </li>
+                </ul>
+            </div>
+            <div class="welcome">
+                <asp:Label ID="lblWelcome" runat="server" />
+            </div>
+            <div id="content">
+                <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+            </div>
+            <div id="footer">iGrow Sierra Leone &copy; 2026<br />Supporting local agriculture</div>
+        </form>
+    </body>
+</html>

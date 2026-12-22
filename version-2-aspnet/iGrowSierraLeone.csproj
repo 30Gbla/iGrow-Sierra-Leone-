@@ -1,0 +1,49 @@
+<?xml version="1.0" ?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="15.0" DefaultTargets="Build">
+    <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')"/>
+    <PropertyGroup>
+        <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+        <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+        <ProjectGuid>{7A49788D-E848-421B-9710-96B4B0434CA1}</ProjectGuid>
+        <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+        <OutputType>Library</OutputType>
+        <RootNamespace>iGrowSierraLeone</RootNamespace>
+        <AssemblyName>iGrowSierraLeone</AssemblyName>
+        <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+        <OutputPath>bin\</OutputPath>
+        <UseIISExpress>true</UseIISExpress>
+        <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">17.0</VisualStudioVersion>
+        <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+    </PropertyGroup>
+    <ItemGroup>
+        <Reference Include="System"/>
+        <Reference Include="System.Core"/>
+        <Reference Include="System.Web"/>
+        <Reference Include="System.Configuration"/>
+        <Reference Include="System.Web.Extensions"/>
+    </ItemGroup>
+    <ItemGroup>
+        <Compile Include="Login.aspx.designer.cs"/>
+        <Compile Include="Login.aspx.cs"/>
+        <Compile Include="SignUp.aspx.designer.cs"/>
+        <Compile Include="Site.Master.cs"/>
+        <Content Include="Farmers.aspx"/>
+        <Content Include="Management.aspx"/>
+        <Content Include="Web.config"/>
+        <Compile Include="SignUp.aspx.cs"/>
+        <Content Include="Default.aspx"/>
+        <Content Include="Site.Master"/>
+        <Content Include="Marketplace.aspx"/>
+        <Content Include="Login.aspx"/>
+        <Compile Include="Site.Master.designer.cs"/>
+        <Content Include="SignUp.aspx"/>
+        <Content Include="Styles\Site.css"/>
+        <Content Include="Images\cassava.jpg"/>
+        <Content Include="Images\rice.jpg"/>
+        <Content Include="Images\hero-farm.jpg"/>
+        <Content Include="Images\cocoa.jpg"/>
+        <Content Include="Images\vegetables.jpg"/>
+    </ItemGroup>
+    <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets"/>
+    <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets"/>
+</Project>
